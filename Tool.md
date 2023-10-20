@@ -16,7 +16,11 @@ FileHandle类，用于存储与读取配置文件等,内含两个方法 SaveDicS
 
 ## Logger
 
-Logger类，用于输出日志文件以及存储输出日志至./Log/yy-mm-dd.txt文件内，内含四个方法 Debug , Log , Warning , Error
+Logger类，用于输出日志文件以及存储输出日志至./Log/yy-mm-dd.txt文件内，内含四个方法 Debug , Log , Warning , Error 与一个枚举 loggerLevel
+
+- loggerLevel
+
+  控制输出控制台日志的类型，分为Debug,Log,Warning,Error,若该项设置Debug，则会输出Debug,Log,Warning,Error类型，若设置Log则会输出Log,Warning,Error类型，Warning与Error同理。尽管不会输出到控制台，但仍会输入日志文件
 
 - string Debug(string msg)
 
