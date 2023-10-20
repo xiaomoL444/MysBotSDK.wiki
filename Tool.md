@@ -39,3 +39,9 @@ Logger类，用于输出日志文件以及存储输出日志至./Log/yy-mm-dd.tx
   用于输出Error内容，返回 "[ERROR] {msg}\n"
 
 ## Timer
+
+Timer类，用于定时完成任务，内含一个方法 Register
+
+- void Register(string name, System.Timers.ElapsedEventHandler eventHandle, int hour, int minute)
+
+  用于注册定时器事件，name为事件名称，eventHandle为事件，hour与minute为事件触发事件，若要不同时间触发同一时间...再注册一遍即可
