@@ -19,6 +19,19 @@ FileHandle类，用于存储与读取配置文件等,内含两个方法 SaveDicS
 Logger类，用于输出日志文件以及存储输出日志至./Log/yy-mm-dd.txt文件内，内含四个方法 Debug , Log , Warning , Error
 
 - string Debug(string msg)
-用于输出Debug
+
+用于输出Debug内容，返回 "[DEBUG] {msg}\n"
+
+- string Log(string msg)
+
+用于输出Log内容，返回 "[Log] {msg}\n"
+
+- string LogWarning(string msg)
+
+用于输出Warning内容，返回 "[WARNING] {msg}\n"
+
+- string LogError(string msg)
+
+用于输出Error内容，返回 "[ERROR] {msg}\n"
 
 ## Timer
