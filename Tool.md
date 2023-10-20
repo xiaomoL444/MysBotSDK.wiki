@@ -1,6 +1,6 @@
 # Tool
 
-SDK内的MysBotSDK.Tool命名空间，一共有四个类FileHandle(#FileHandle)，Logger(#Logger)，Timer(#Timer)
+SDK内的MysBotSDK.Tool命名空间，一共有四个类[FileHandle](#FileHandle)，[Logger](#Logger)，[Timer](#Timer)
 
 ## FileHandle
 
