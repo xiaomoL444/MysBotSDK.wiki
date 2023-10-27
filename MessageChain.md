@@ -4,7 +4,7 @@
 
 共有六种方法
 - Text("")插入一段文本
-- At(villa_id,uid)@At指定用
+- At(villa_id,uid)@At指定用户
 - AtAll()@At所有人 !!!注意At与AtAll不能同时使用 
 - Url_Link("")插入一段url
 - Quote(message_id,send_time)引用消息
