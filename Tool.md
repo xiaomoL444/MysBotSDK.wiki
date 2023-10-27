@@ -10,9 +10,13 @@ FileHandle类，用于存储与读取配置文件等,内含两个方法 SaveDicS
 
   用于存储文件，path为存储地址，dic则是储存的配置文件字典，返回储存的配置文件字典
 
+  若文件不存在则创建文件
+
 - Dictionary<string,string> ReadAsDicString(string path)
 
   用于读取文件，path为存储地址，返回读取到的字典文件
+
+  若文件不存在则创建文件
 
 ## Logger
 
