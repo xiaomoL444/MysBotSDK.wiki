@@ -48,4 +48,4 @@ Timer类，用于定时完成任务，内含一个方法 Register
 
 - void Register(string name, System.Timers.ElapsedEventHandler eventHandle, int hour, int minute)
 
-  用于注册定时器事件，name为事件名称，eventHandle为事件，hour与minute为事件触发事件，若要不同时间触发同一时间...再注册一遍即可
+  用于注册定时器事件，name为事件名称，eventHandle为事件，hour与minute为事件触发时间，若要不同时间触发同一时间...再注册一遍即可
