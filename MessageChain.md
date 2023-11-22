@@ -13,4 +13,4 @@
 - Font_Style(start_index, length, Entity_Detail.Font_Style)自定义字符样式的区域
 
 ## !
-字符样式可以通过逻辑或让同一段文字添加不同的样式(eg. ~~~Font_Style(0, 1, Entity_Detail.Font_Style.bold|Entity_Detail.Font_Style.italic)~~~)
+字符样式可以通过逻辑或让同一段文字添加不同的样式(eg. ···Font_Style(0, 1, Entity_Detail.Font_Style.bold|Entity_Detail.Font_Style.italic)···)
