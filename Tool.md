@@ -6,6 +6,8 @@ SDK内的MysBotSDK.Tool命名空间，一共有三个类[FileHandle](#FileHandle
 
 FileHandle类，用于存储与读取配置文件等,内含两个方法 SaveDicString 与 ReadAsDicString
 
+只是简单的储存json配置信息，一个键对应一个值
+
 - Dictionary<string,string> SaveDicString(string path, Dictionary<string, string> dic)
 
   用于存储文件，path为存储地址，dic则是储存的配置文件字典，返回储存的配置文件字典
